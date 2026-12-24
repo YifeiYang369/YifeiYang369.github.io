@@ -237,6 +237,7 @@
     <a class="brand" href="#top"><span class="dot">YY</span> Yifei Yang</a>
     <nav class="nav" aria-label="Sections">
       <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
       <a href="#about">About</a>
@@ -329,10 +330,27 @@
     </div>
   </section>
 
-  <!-- EXPERIENCE -->
+  <!-- RESEARCH -->
+    <section id="research">
+      <div class="wrap">
+        <div class="sec-head"><span class="no">02</span><h2>Research & Publications</h2></div>
+        <p class="sec-sub">Solo-author mathematics research — exact results, machine-checked proofs.</p>
+        <div class="proj-grid" style="grid-template-columns:1fr">
+          <article class="proj reveal">
+            <div class="tagrow"><span class="cat">Mathematics · Graph Theory</span><span class="when">Dec 2026</span></div>
+            <h3><a href="https://github.com/YifeiYang369/cubic-diamond-chains" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">An exact induced-cycle number for a family of cubic diamond chains</a></h3>
+            <p>Solo-author paper submitted to Discrete Mathematics (Note). I proved exact formulas for the induced-cycle vertex number, minimum bad vertices, and (1,2)-domination number of a connected cubic diamond-chain family, plus a general multi-edge cubic core replacement theorem. The results are backed by exhaustive Python enumeration (2^18 core subsets), boundary-state dynamic programming, and a zero-dependency Lean 4 formalization in a reproducible, MIT-licensed repository.</p>
+            <div class="stack"><span>Graph Theory</span><span>Lean 4</span><span>Python</span><span>Formal Verification</span><span>Dynamic Programming</span></div>
+            <div class="metric">Exact formulas, verified three ways — proof, enumeration, and formalization. <a href="https://github.com/YifeiYang369/cubic-diamond-chains" target="_blank" rel="noopener">View repository →</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
   <section id="experience">
     <div class="wrap">
-      <div class="sec-head"><span class="no">02</span><h2>Experience & Leadership</h2></div>
+      <div class="sec-head"><span class="no">03</span><h2>Experience & Leadership</h2></div>
       <p class="sec-sub">Teaching AI and robotics, leading teams, and running programs that delivered measurable results.</p>
       <div class="timeline">
         <div class="tl-item reveal">
@@ -368,12 +386,12 @@
   <!-- SKILLS -->
   <section id="skills">
     <div class="wrap">
-      <div class="sec-head"><span class="no">03</span><h2>Skills & Coursework</h2></div>
+      <div class="sec-head"><span class="no">04</span><h2>Skills & Coursework</h2></div>
       <p class="sec-sub">The stack I reach for — and the theory underneath it.</p>
       <div class="skill-grid">
         <div class="skill-card reveal">
           <h3>// languages</h3>
-          <div class="stack"><span>Java</span><span>Python</span><span>C</span><span>JavaScript</span><span>SQL</span></div>
+          <div class="stack"><span>Java</span><span>Python</span><span>C</span><span>JavaScript</span><span>SQL</span><span>Lean 4</span></div>
         </div>
         <div class="skill-card reveal">
           <h3>// tools & technologies</h3>
@@ -401,7 +419,7 @@
   <!-- ABOUT -->
   <section id="about">
     <div class="wrap">
-      <div class="sec-head"><span class="no">04</span><h2>About</h2></div>
+      <div class="sec-head"><span class="no">05</span><h2>About</h2></div>
       <div class="about-grid">
         <div class="about-card reveal">
           <p>I'm a third-year (junior) Computer Science student at the University of Toronto who likes software that ships and gets used. My current focus is the intersection of <strong>AI and everyday finance</strong> — at Savi Finance I'm helping turn raw transaction data into dashboard widgets people can actually understand at a glance.</p>
@@ -513,7 +531,7 @@
 
   /* ---- project filters ---- */
   var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
-  var projs = Array.prototype.slice.call(document.querySelectorAll(".proj"));
+  var projs = Array.prototype.slice.call(document.querySelectorAll("#projects .proj"));
   chips.forEach(function(chip){
     chip.addEventListener("click", function(){
       chips.forEach(function(c){ c.setAttribute("aria-pressed", "false"); });
